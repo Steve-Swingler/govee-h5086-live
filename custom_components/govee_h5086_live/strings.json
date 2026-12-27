@@ -1,0 +1,46 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Choose the plug to monitor. The strongest signal is listed first.",
+        "data": { "address": "Plug" }
+      }
+    },
+    "abort": {
+      "already_configured": "This plug is already set up.",
+      "no_devices_found": "No new H5086 plug is in range of a Bluetooth receiver that can make connections."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "running_watts": "Count as running at or above (watts)",
+          "poll_interval": "Seconds between readings"
+        }
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": { "running": { "name": "Running" } },
+    "sensor": {
+      "power": { "name": "Power" },
+      "current": { "name": "Current" },
+      "voltage": { "name": "Voltage" },
+      "energy_today": { "name": "Energy today" },
+      "status": {
+        "name": "Bluetooth status",
+        "state": {
+          "starting": "Starting",
+          "not_seen": "Plug not in range",
+          "connecting": "Connecting",
+          "handshake": "Handshake",
+          "connected": "Connected",
+          "no_handshake": "Plug ignored handshake",
+          "no_data": "No readings",
+          "error": "Error"
+        }
+      }
+    }
+  }
+}

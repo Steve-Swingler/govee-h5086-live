@@ -1,0 +1,13 @@
+{
+  "domain": "govee_h5086_live",
+  "name": "Govee H5086 Live Power",
+  "codeowners": ["@Steve-Swingler"],
+  "config_flow": true,
+  "dependencies": ["bluetooth_adapters"],
+  "documentation": "https://github.com/Steve-Swingler/govee-h5086-live",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/Steve-Swingler/govee-h5086-live/issues",
+  "requirements": ["bleak-retry-connector>=3.5.0", "cryptography>=41.0"],
+  "version": "0.1.0"
+}
